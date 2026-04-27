@@ -1,0 +1,39 @@
+/* style.css */
+
+body{
+    background-color: beige;
+    font-family: Arial;
+    padding: 20px;
+}
+
+h1{
+    color: maroon;
+}
+
+h2{
+    color: darkgreen;
+}
+
+.p1{
+    color: blue;
+}
+
+.p2{
+    color: #ff6600;
+}
+
+.p3{
+    color: rgb(100,150,200);
+}
+
+.box{
+    border: 2px solid red;
+    background-color: lightyellow;
+    padding: 15px;
+    width: 280px;
+    margin-top: 15px;
+}
+
+.last{
+    margin-top: 20px;
+}
